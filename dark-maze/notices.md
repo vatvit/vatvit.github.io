@@ -10,8 +10,8 @@ permalink: "/dark-maze/notices/"
   these hashes no longer match the lockfiles.
 
   sources:
-    src-tauri/Cargo.lock                    d4cdacd5ab54a0b8cf836d529873f1e9ade8c8586d491b60b5c9ca68e4e3663a
-    packaging/package-lock.json             1a62aa221256773eccc64499627e83bf84ebfbdfed51cfdabf84960be3366095
+    src-tauri/Cargo.lock                    144544f71f2d734c150a28d519d458326cac48fd7dd0cf523bc38f985317d17f
+    packaging/package-lock.json             58ca57072044c13040bf94d8959f18bf26a79b1ef53e8bf629ef978ba997525e
 -->
 
 # Third-party notices
@@ -493,10 +493,10 @@ the iOS bundle:
 
 | Component | Version | Licence |
 |---|---|---|
-| @capacitor/core | 6.2.1 | MIT |
-| @capacitor/android | 6.2.1 | MIT |
-| @capacitor/ios | 6.2.1 | MIT |
-| @capacitor/app | 6.0.3 | MIT |
+| @capacitor/core | 8.5.1 | MIT |
+| @capacitor/android | 8.5.1 | MIT |
+| @capacitor/ios | 8.5.1 | MIT |
+| @capacitor/app | 8.1.1 | MIT |
 
 `@capacitor/cli` and `@tauri-apps/cli` are build tools. They produce the
 artifacts and no part of them is inside one, so they are deliberately absent.
@@ -507,14 +507,14 @@ Gradle pulls these in where npm never sees them, so they are easy to miss:
 
 | Library | Version | Licence |
 |---|---|---|
-| androidx.appcompat:appcompat | 1.6.1 | Apache-2.0 |
-| androidx.core:core | 1.12.0 | Apache-2.0 |
-| androidx.activity:activity | 1.8.0 | Apache-2.0 |
-| androidx.fragment:fragment | 1.6.2 | Apache-2.0 |
-| androidx.coordinatorlayout:coordinatorlayout | 1.2.0 | Apache-2.0 |
-| androidx.core:core-splashscreen | 1.0.1 | Apache-2.0 |
-| androidx.webkit:webkit | 1.9.0 | Apache-2.0 |
-| org.apache.cordova:framework | 10.1.1 | Apache-2.0 |
+| androidx.appcompat:appcompat | 1.7.1 | Apache-2.0 |
+| androidx.core:core | 1.17.0 | Apache-2.0 |
+| androidx.activity:activity | 1.11.0 | Apache-2.0 |
+| androidx.fragment:fragment | 1.8.9 | Apache-2.0 |
+| androidx.coordinatorlayout:coordinatorlayout | 1.3.0 | Apache-2.0 |
+| androidx.core:core-splashscreen | 1.2.0 | Apache-2.0 |
+| androidx.webkit:webkit | 1.14.0 | Apache-2.0 |
+| org.apache.cordova:framework | 14.0.1 | Apache-2.0 |
 | org.jetbrains.kotlin (stdlib, via kotlin-bom) | — | Apache-2.0 |
 
 JUnit, Espresso and Mockito appear in the Gradle files under
