@@ -47,7 +47,10 @@
   .pitch h2 a { color: var(--yellow); text-decoration: none; }
   .pitch h2 a:hover { text-decoration: underline; }
   .pitch .cta { margin-top: 20px; font-size: 18px; }
-  .pitch .also { margin: 16px 0 0; text-align: center; }
+  .stores-label { margin: 18px 0 0; text-align: center; color: var(--dim); font-size: 14px; }
+  .stores-row { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; }
+  .stores-row img { display: block; height: 76px; width: auto; }
+  .pitch .also { margin: 4px 0 0; text-align: center; }
   .pitch .warn { margin: 16px 0 0; font-size: 13px; }
 
   video, .shots img { width: 100%; display: block; border: 1px solid var(--rule); }
@@ -81,7 +84,14 @@
         <p>A first-person maze in the dark. Nine floors, one night, and something blind listening for your footsteps.</p>
         <a class="cta" href="dark-maze/play/">Play the free demo</a>
         <p class="cta-note">One floor of the nine, in your browser — no account, no install. Works on a phone too.</p>
-        <p class="also"><a href="https://play.google.com/store/apps/details?id=com.vatvit.darkmaze">Full game on Google Play</a> · <a href="dark-maze/">More about the game</a></p>
+        <!-- One <a> per store that is LIVE and buyable; the next one goes in beside it.
+             Google's own badge, unaltered and self-hosted: its rules allow no home-made
+             icon. The clear space it asks for is already inside the file. -->
+        <p class="stores-label">The full game:</p>
+        <div class="stores-row">
+          <a href="https://play.google.com/store/apps/details?id=com.vatvit.darkmaze"><img src="media/google-play-badge.png" width="646" height="250" alt="Get it on Google Play"></a>
+        </div>
+        <p class="also"><a href="dark-maze/">More about the game</a></p>
         <p class="warn">Contains sudden loud sounds, jump scares and sharp changes from dark to bright.</p>
       </div>
     </section>
@@ -108,7 +118,7 @@
       <li><a href="https://github.com/vatvit">GitHub</a></li>
       <li><a href="dark-maze/privacy/">Dark Maze privacy policy</a></li>
     </ul>
-    <p>Copyright © 2026 vatvit.</p>
+    <p>Copyright © 2026 vatvit. Google Play and the Google Play logo are trademarks of Google LLC.</p>
   </footer>
 
 </div>

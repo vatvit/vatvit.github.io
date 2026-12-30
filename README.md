@@ -21,6 +21,7 @@ One folder per project, documents directly inside it:
 
 ```
 index.html                  the landing page: what vatvit makes, the games first
+media/                      what only the landing page uses: the store badges
 _config.yml                 Pages config — theme, link rewriting
 dark-maze/
   privacy.md                -> https://vatvit.github.io/dark-maze/privacy/
