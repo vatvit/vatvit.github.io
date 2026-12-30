@@ -20,7 +20,7 @@ different owner needs its own host — do not reach for this repo by reflex beca
 One folder per project, documents directly inside it:
 
 ```
-index.md                    the landing page; add a section per project
+index.html                  the landing page: what vatvit makes, the games first
 _config.yml                 Pages config — theme, link rewriting
 dark-maze/
   privacy.md                -> https://vatvit.github.io/dark-maze/privacy/
@@ -46,7 +46,7 @@ review again.
 
    **The `permalink` is the contract.** Without it the page lands at `/dark-maze/privacy.html`
    instead, and that is not the address anyone was given.
-3. Link it from `index.md`.
+3. Link it from `index.html`, or from the project's own page if it has one.
 4. Push. Pages rebuilds in about a minute.
 
 ## Where these documents come from

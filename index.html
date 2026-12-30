@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>vatvit — small games with a DOS-era soul</title>
+<meta name="description" content="I am one person making small retro games. Dark Maze: The Tower has a free demo, right in your browser.">
+<link rel="canonical" href="https://vatvit.github.io/">
+<link rel="icon" href="dark-maze/media/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="dark-maze/media/apple-touch-icon.png">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="vatvit">
+<meta property="og:title" content="vatvit — small games with a DOS-era soul">
+<meta property="og:description" content="I am one person making small retro games. Dark Maze: The Tower has a free demo, right in your browser.">
+<meta property="og:url" content="https://vatvit.github.io/">
+<meta property="og:image" content="https://vatvit.github.io/dark-maze/media/title-plate.png">
+<meta property="og:image:width" content="1920">
+<meta property="og:image:height" content="1080">
+<meta name="twitter:card" content="summary_large_image">
+
+<!-- The game's own palette, type and button, published by the game's repo.
+     Linked rather than copied, so this page cannot drift from it. The pictures
+     are the game's published files for the same reason. -->
+<link rel="stylesheet" href="dark-maze/style.css">
+
+<style>
+  .wrap { max-width: 1000px; margin: 0 auto; padding: 28px 24px 40px; }
+
+  .who { margin: 0 0 28px; }
+  .who .name {
+    margin: 0; color: var(--yellow); font-weight: 700; font-size: 18px;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  .who h1 { margin: 4px 0 6px; font-size: clamp(28px, 5vw, 44px); line-height: 1.15; color: #eef1f8; }
+  .who p { margin: 0; max-width: 46em; color: var(--dim); font-size: 17px; }
+
+  .game { background: var(--panel); border: 1px solid var(--rule); display: grid; grid-template-columns: 1fr 1fr; }
+  /* The plate is 16:9 with wide black sides; the square crop keeps the whole
+     wordmark and the tower and loses only black. */
+  .plate img {
+    display: block; width: 100%; height: 100%; min-height: 100%;
+    aspect-ratio: 1; object-fit: cover; image-rendering: pixelated; background: #000;
+  }
+  .pitch { padding: 28px 26px; align-self: center; }
+  .pitch h2 { margin: 0 0 12px; font-size: 26px; line-height: 1.2; text-transform: none; letter-spacing: 0; }
+  .pitch h2 a { color: var(--yellow); text-decoration: none; }
+  .pitch h2 a:hover { text-decoration: underline; }
+  .pitch .cta { margin-top: 20px; font-size: 18px; }
+  .pitch .also { margin: 16px 0 0; text-align: center; }
+  .pitch .warn { margin: 16px 0 0; font-size: 13px; }
+
+  video, .shots img { width: 100%; display: block; border: 1px solid var(--rule); }
+  .shots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 14px; }
+  .shots img { image-rendering: pixelated; }
+
+  .small { color: var(--dim); font-size: 15px; }
+
+  @media (max-width: 720px) {
+    .wrap { padding: 20px 16px 32px; }
+    .game { grid-template-columns: 1fr; }
+    .plate img { aspect-ratio: 4 / 3; }
+    .pitch { padding: 22px 18px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="who">
+    <p class="name">vatvit</p>
+    <h1>I make small games with a DOS-era soul.</h1>
+    <p>I grew up on DOS games, and now I make my own. Design, code, art, animation, music, sound: no team, no freelancers, no other people at all. Just me, with AI as one of my tools. It's a tool, not a person, right? …Right?</p>
+  </header>
+
+  <main>
+    <section class="game">
+      <a class="plate" href="dark-maze/"><img src="dark-maze/media/title-plate.png" width="1920" height="1080" alt="DARK MAZE: a figure on a hill at night, looking at the wizard's tower under the moon"></a>
+      <div class="pitch">
+        <h2><a href="dark-maze/">Dark Maze: The Tower</a></h2>
+        <p>A first-person maze in the dark. Nine floors, one night, and something blind listening for your footsteps.</p>
+        <a class="cta" href="dark-maze/play/">Play the free demo</a>
+        <p class="cta-note">One floor of the nine, in your browser — no account, no install. Works on a phone too.</p>
+        <p class="also"><a href="https://play.google.com/store/apps/details?id=com.vatvit.darkmaze">Full game on Google Play</a> · <a href="dark-maze/">More about the game</a></p>
+        <p class="warn">Contains sudden loud sounds, jump scares and sharp changes from dark to bright.</p>
+      </div>
+    </section>
+
+    <h2>Seeing is believing</h2>
+    <video controls preload="none" poster="dark-maze/media/corridor-with-map.png" playsinline>
+      <source src="dark-maze/media/trailer.webm" type="video/webm">
+      <a href="dark-maze/media/trailer.webm">Watch the trailer</a>
+    </video>
+    <div class="shots">
+      <img src="dark-maze/media/menu-video-modes.png" width="1920" height="1080" style="height:auto" alt="The video mode menu: you choose your graphics card before anything starts" loading="lazy">
+      <img src="dark-maze/media/cga-corridor.png" width="1920" height="1080" style="height:auto" alt="A corridor of the maze in CGA colours" loading="lazy">
+      <img src="dark-maze/media/ega-corridor.png" width="1920" height="1080" style="height:auto" alt="The same corridor in EGA colours" loading="lazy">
+    </div>
+
+    <h2>Also by me</h2>
+    <p class="small"><a href="https://github.com/vatvit/claude-plugins"><strong>Claude Plugins</strong></a> — free, open-source plugins for Claude Code that keep a project's docs, tasks and decisions as plain files the agent can find its way around.</p>
+  </main>
+
+  <footer>
+    <ul>
+      <li><a href="mailto:vatvit.dev@gmail.com">vatvit.dev@gmail.com</a></li>
+      <li><a href="https://vatvitdev.itch.io/">itch.io</a></li>
+      <li><a href="https://github.com/vatvit">GitHub</a></li>
+      <li><a href="dark-maze/privacy/">Dark Maze privacy policy</a></li>
+    </ul>
+    <p>Copyright © 2026 vatvit.</p>
+  </footer>
+
+</div>
+</body>
+</html>
