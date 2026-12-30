@@ -8,7 +8,7 @@ description: Published artefacts for vatvit's projects — policies, licences an
 Documents that need a permanent public address: privacy policies, licences, and anything a store
 listing or an app has to link to.
 
-## Dark Maze
+## [Dark Maze](dark-maze/)
 
 A first-person maze in the dark — nine floors, one night, and something blind listening for
 footsteps.
