@@ -44,18 +44,16 @@
   }
   .pitch { padding: 28px 26px; align-self: center; }
   .pitch h2 { margin: 0 0 12px; font-size: 26px; line-height: 1.2; text-transform: none; letter-spacing: 0; }
-  .pitch h2 a { color: var(--yellow); text-decoration: none; }
-  .pitch h2 a:hover { text-decoration: underline; }
+  .pitch h2 a { color: var(--yellow); text-decoration-thickness: 2px; text-underline-offset: 5px; }
+  .pitch h2 a:hover { color: #eef1f8; }
+  /* The picture is a link too, and says so under the pointer and the keyboard. */
+  .plate:hover img, .plate:focus-visible img { outline: 3px solid var(--yellow); outline-offset: -3px; }
   .pitch .cta { margin-top: 20px; font-size: 18px; }
   .stores-label { margin: 18px 0 0; text-align: center; color: var(--dim); font-size: 14px; }
   .stores-row { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; }
   .stores-row img { display: block; height: 76px; width: auto; }
   .pitch .also { margin: 4px 0 0; text-align: center; }
   .pitch .warn { margin: 16px 0 0; font-size: 13px; }
-
-  video, .shots img { width: 100%; display: block; border: 1px solid var(--rule); }
-  .shots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 14px; }
-  .shots img { image-rendering: pixelated; }
 
   .small { color: var(--dim); font-size: 15px; }
 
@@ -95,17 +93,6 @@
         <p class="warn">Contains sudden loud sounds, jump scares and sharp changes from dark to bright.</p>
       </div>
     </section>
-
-    <h2>Seeing is believing</h2>
-    <video controls preload="none" poster="dark-maze/media/corridor-with-map.png" playsinline>
-      <source src="dark-maze/media/trailer.webm" type="video/webm">
-      <a href="dark-maze/media/trailer.webm">Watch the trailer</a>
-    </video>
-    <div class="shots">
-      <img src="dark-maze/media/menu-video-modes.png" width="1920" height="1080" style="height:auto" alt="The video mode menu: you choose your graphics card before anything starts" loading="lazy">
-      <img src="dark-maze/media/cga-corridor.png" width="1920" height="1080" style="height:auto" alt="A corridor of the maze in CGA colours" loading="lazy">
-      <img src="dark-maze/media/ega-corridor.png" width="1920" height="1080" style="height:auto" alt="The same corridor in EGA colours" loading="lazy">
-    </div>
 
     <h2>Also by me</h2>
     <p class="small"><a href="https://github.com/vatvit/claude-plugins"><strong>Claude Plugins</strong></a> — free, open-source plugins for Claude Code that keep a project's docs, tasks and decisions as plain files the agent can find its way around.</p>
