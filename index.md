@@ -13,6 +13,7 @@ listing or an app has to link to.
 A first-person maze in the dark — nine floors, one night, and something blind listening for
 footsteps.
 
+- [The game: screenshots, trailer, a free demo and where to buy it](dark-maze/)
 - [Privacy Policy](dark-maze/privacy/)
 
 ## Contact
